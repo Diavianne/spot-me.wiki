@@ -19,3 +19,8 @@ Les utilisateurs pourront :
 - Anonyme (utilisateur enregistré) : utilisateur avec un compte existant mais non identifié
 - Spoter (enregistré) : un utilisateur authentifié et qui partage des spots
 
+## Divers
+- Persona : utilisateur idéal avec son identité, culture, cuisine, objectifs et frustration 
+- Benchmark, SWOT, MOSCOW
+- Gestion de projet
+- à partir du moment où des fonctionnalités sont détaillées : maquettage, charte graphique (couleurs, iconographie, polices)
