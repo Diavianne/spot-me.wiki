@@ -41,6 +41,15 @@ Les utilisateurs pourront :
 | **Longitude** | Décimal | 9,6 | Oui | 2.872722|
 
 
+#### Entité : catégorie
+
+| Attribut | Type | Longueur/précision | Obligation | Exemple |
+| --- | --- | --- | --- | --- |
+| **Nom** | Texte |100 | Oui | Restaurant, Cinéma, Musée |
+
+
+
+
 ### Modèle Conceptuel des données (MCD)
 ![image](https://github.com/Diavianne/spot-me/assets/126564806/7e32c49b-365e-4024-bef2-995845adde6f)
 
