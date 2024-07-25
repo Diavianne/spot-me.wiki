@@ -75,6 +75,12 @@ CREATE TABLE t_spots(
 ```sql
 DROP TABLE IF EXISTS t_spots;
 
+CREATE TABLE t_categories(
+   spot_name VARCHAR(200),
+   CONSTRANT t_categories_pkey
+   PRIMARY KEY(spot_name)
+);
+
 CREATE TABLE t_spots(
    id_spot INT GENERATED ALWAYS AS IDENTITY,
    spot_name VARCHAR(200),
@@ -83,8 +89,10 @@ CREATE TABLE t_spots(
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(50),
    CONSTRAINT t_spots_pkey PRIMARY KEY(id_spot),
-   CONSTRAINT t_spots_ukey UNIQUE(spot_name, spot_lat, spot_lng)
+   CONSTRAINT t_spots_ukey UNIQUE(spot_name, spot_lat, spot_lng),
+   CONSTRAINT t_categories_pkey PRIMARY KEY (category_name)
 );
+
 ```
 
 ### Script DML d'initialisation des données
