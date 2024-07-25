@@ -76,10 +76,10 @@ CREATE TABLE t_spots(
 DROP TABLE IF EXISTS t_spots;
 
 CREATE TABLE t_categories(
-   spot_name VARCHAR(200),
-   CONSTRANT t_categories_pkey
-   PRIMARY KEY(spot_name)
-);
+	id_category int GENERATED ALWAYS AS IDENTITY,
+	category_name varchar(100) NOT NULL,
+	CONSTRAINT t_category_pkey PRIMARY KEY(id_category),
+	CONSTRAINT t_category_ukey UNIQUE (category_name)
 
 CREATE TABLE t_spots(
    id_spot INT GENERATED ALWAYS AS IDENTITY,
